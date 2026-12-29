@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة nono_py للغة APL
 
 مكتبة nono_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nono_py`.
